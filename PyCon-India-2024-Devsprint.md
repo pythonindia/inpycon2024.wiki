@@ -5,7 +5,7 @@ During Devsprints, mentors/contributors of OSS projects guide participants throu
 
 ## When and Where?
 
-Devsprints for this edition of PyCon India will also be conducted at same venue, Nimhans, Bengaluru. The exact format on how it will be conducted will be communicated to the Mentors/Attendees close to the Sprints.
+Devsprints for this edition of PyCon India will also be conducted Google Office, Bengaluru. The exact location and format on how it will be conducted will be communicated to the Mentors/Attendees close to the Sprints.
 
 ## Submit a Project
 If you are a contributor or have been involved in the maintenance of any Open Source project, please come forward and add your project. This project can be any interesting Open source project which is based on Python. Ideally, you should have a history with the project through previous code commits. Your responsibility will be to help your team set up their development environment, list out beginner-friendly bugs, and guide them on any problems they face during the event.
