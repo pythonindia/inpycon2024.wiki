@@ -12,6 +12,4 @@ If you are a contributor or have been involved in the maintenance of any Open So
 
 ### How to add a Project?
 
-Just edit the **Projects** table below using the [edit link](https://github.com/pythonindia/inpycon2024/wiki/List-of-PyCon-India-2024-Projects/_edit) to add your Project following the pattern. Also, fill this form to provide your contact details.
-
-_Note: You need to be logged into your GitHub account to edit the page_
+You can propose the project using [junction](https://in.pycon.org/cfp/devsprint-2024/proposals/).
